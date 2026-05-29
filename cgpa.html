@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator | Campus AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="cgpa">
+  <div class="cursor-glow"></div>
+  <header class="navbar">
+    <div class="logo">CAMPUS AI</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attendance.html">Attendance</a>
+      <a href="converter.html">Converter</a>
+      <a href="password.html">Password</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="expense.html">Expense</a>
+      <a href="theme.html">Theme</a>
+      <a href="typing.html">Typing</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>CGPA<br>Calculator</h1>
+      <p>Calculate cumulative GPA with subject-level credits and grades. Each module now lives on its own page for easier navigation.</p>
+      <a href="index.html"><button class="primary-btn">Back to Modules</button></a>
+    </div>
+    <div class="hero-right">
+      <div class="orb"></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">CGPA Module</h2>
+    <div class="card">
+      <h3>Enter Subject Credits and Marks</h3>
+      <div class="subject-grid">
+        <div class="subject-row">
+          <label>ML</label>
+          <input type="number" class="subject-credit" min="0" placeholder="Credits">
+          <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks">
+        </div>
+        <div class="subject-row">
+          <label>DL</label>
+          <input type="number" class="subject-credit" min="0" placeholder="Credits">
+          <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks">
+        </div>
+        <div class="subject-row">
+          <label>MERN</label>
+          <input type="number" class="subject-credit" min="0" placeholder="Credits">
+          <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks">
+        </div>
+        <div class="subject-row">
+          <label>OS</label>
+          <input type="number" class="subject-credit" min="0" placeholder="Credits">
+          <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks">
+        </div>
+        <div class="subject-row">
+          <label>DSA</label>
+          <input type="number" class="subject-credit" min="0" placeholder="Credits">
+          <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks">
+        </div>
+        <div class="subject-row">
+          <label>ADSA</label>
+          <input type="number" class="subject-credit" min="0" placeholder="Credits">
+          <input type="number" class="subject-marks" min="0" max="100" placeholder="Marks">
+        </div>
+      </div>
+      <button onclick="calculateCGPA()">Calculate CGPA</button>
+      <div class="result" id="cgpaResult"></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Campus Utility Hub • Futuristic Student Dashboard</footer>
+  <script src="scripts.js"></script>
+</body>
+</html>

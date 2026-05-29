@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz System | Campus AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="quiz">
+  <div class="cursor-glow"></div>
+  <header class="navbar">
+    <div class="logo">CAMPUS AI</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="attendance.html">Attendance</a>
+      <a href="cgpa.html">CGPA</a>
+      <a href="converter.html">Converter</a>
+      <a href="password.html">Password</a>
+      <a href="expense.html">Expense</a>
+      <a href="theme.html">Theme</a>
+      <a href="typing.html">Typing</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Quiz<br>System</h1>
+      <p>Select answers and move through built-in questions on a dedicated quiz page.</p>
+      <a href="index.html"><button class="primary-btn">Back to Modules</button></a>
+    </div>
+    <div class="hero-right">
+      <div class="orb"></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Quiz Module</h2>
+    <div class="card">
+      <h3>Answer the Questions</h3>
+      <div id="quizQuestion"></div>
+      <div id="quizOptions"></div>
+      <button class="primary-btn" id="submitAnswerBtn" onclick="submitAnswer()">Submit Answer</button>
+      <div class="result" id="quizResult"></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Campus Utility Hub • Futuristic Student Dashboard</footer>
+  <script src="scripts.js"></script>
+</body>
+</html>
